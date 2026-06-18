@@ -1,4 +1,3 @@
-[index - Copy.html](https://github.com/user-attachments/files/29074877/index.-.Copy.html)
 <!DOCTYPE html>
 <html lang="en">
 <head>
